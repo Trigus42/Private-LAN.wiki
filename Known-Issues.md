@@ -4,8 +4,7 @@
 Mon Jul 26 15:00:00 UTC 2036
 ```
 
-This can lead to several commands like apk failing.
-For example:
+This can lead to several commands failing. For example:
 ```
 / # apk update
 fetch https://dl-cdn.alpinelinux.org/alpine/v3.14/main/armv7/APKINDEX.tar.gz
