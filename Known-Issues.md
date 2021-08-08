@@ -25,7 +25,7 @@ WARNING: Ignoring https://dl-cdn.alpinelinux.org/alpine/v3.14/community: No such
 ### Solution:  
 Update the libseccomp2 package to version 2.4 or newer. If no never version is available from your sources, try to manually download and install a newer version from [here](http://ftp.debian.org/debian/pool/main/libs/libseccomp/).
 
-Example commands for the RPi3:
+Example commands for the RPi:
 ```
 $ wget http://ftp.debian.org/debian/pool/main/libs/libseccomp/libseccomp2_2.5.1-1_armhf.deb
 $ dpkg -i libseccomp2_2.5.1-1_armhf.deb
